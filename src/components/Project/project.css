@@ -1,0 +1,75 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.cont-5 {
+    height: 120vh;
+    background-color:  rgb(26, 54, 46);
+    position: relative;
+}
+
+.project0 {
+    position: absolute;
+    top: 5vh;
+    left: 85vh;
+    font-size: 30px;
+}
+
+.project1 {
+    
+    position: absolute;
+    background-color: aqua;
+    height: 45vh;
+    width: 80vh;
+    border-radius: 10px;
+    top: 13vh;
+    left: 10vh;
+}
+
+.project2 {
+    position: absolute;
+    background-color: rgb(155, 224, 204);
+    height: 45vh;
+    width: 80vh;
+    border-radius: 10px;
+    top: 65vh;
+    left: 10vh;
+}
+
+.project3 {
+    position: absolute;
+    background-color: rgb(3, 30, 30);
+    height: 45vh;
+    width: 80vh;
+    border-radius: 10px;
+    top: 13vh;
+    left: 100vh;
+}
+
+.project4 {
+     position: absolute;
+    background-color: rgb(137, 196, 189);
+    height: 45vh;
+    width: 80vh;
+    border-radius: 10px;
+    top: 65vh;
+    left: 100vh;
+}
+.project1:hover{
+    transform: scale(1.05);
+}
+.project2:hover{
+    transform: scale(1.05);
+}
+.project3:hover{
+    transform: scale(1.05);
+}
+.project4:hover{
+    transform: scale(1.05);
+}
+img{
+    height: 45vh;
+    width:80vh ;
+    border-radius: 10px;
+}

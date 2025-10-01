@@ -1,0 +1,219 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.cont-3 {
+    height: 100vh;
+    background-color: rgba(42, 84, 72, 0.87);
+    position: relative;
+}
+
+.skill {
+    position: absolute;
+    top: 60px;
+    left: 85vh;
+    color: black;
+    align-items: center;
+}
+
+.skill1 {
+    position: absolute;
+    height: 75vh;
+    width: 150vh;
+    background-color: rgba(21, 23, 22, 0.708);
+    top: 17vh;
+    left: 25vh;
+    border-radius: 10px;
+
+}
+
+.html {
+    position: absolute;
+    background-color: rgb(255, 140, 0);
+    height: 25vh;
+    width: 40vh;
+    top: 5vh;
+    left: 8vh;
+    border-radius: 10px;
+
+
+}
+
+.fah-icon {
+    color: #fff;
+    font-size: 60px;
+    margin-left: 40%;
+    margin-top: 20%;
+
+}
+
+.parag {
+    font-size: 25px;
+    margin-left: 38%;
+    margin-top: 0%;
+
+}
+
+.css {
+    position: absolute;
+    background-color: rgb(64, 64, 234);
+    height: 25vh;
+    width: 40vh;
+    top: 40vh;
+    left: 8vh;
+    border-radius: 10px;
+}
+
+.fac-icon {
+    color: #8cc0c2;
+    font-size: 60px;
+    margin-left: 40%;
+    margin-top: 20%;
+}
+
+.parag1 {
+    font-size: 25px;
+    margin-left: 38%;
+    margin-top: 0%;
+}
+
+.javascript {
+    position: absolute;
+    background-color: yellow;
+    height: 25vh;
+    width: 40vh;
+    top: 5vh;
+    left: 53vh;
+    border-radius: 10px;
+}
+
+.javascript6 {
+    color: #b7c28c;
+    font-size: 60px;
+    margin-left: 40%;
+    margin-top: 20%;
+}
+
+.parag2 {
+    font-size: 25px;
+    margin-left: 35%;
+    margin-top: 0%;
+}
+
+.react {
+    position: absolute;
+    background-color: white;
+    height: 25vh;
+    width: 40vh;
+    top: 40vh;
+    left: 53vh;
+    border-radius: 10px;
+}
+
+.loreact {
+    color: #5d6d1c;
+    font-size: 60px;
+    margin-left: 40%;
+    margin-top: 20%;
+}
+
+.parag3 {
+    font-size: 25px;
+    margin-left: 38%;
+    margin-top: 0%;
+}
+
+.node {
+    position: absolute;
+    background-color: rgb(151, 17, 144);
+    height: 25vh;
+    width: 40vh;
+    top: 5vh;
+    left: 100vh;
+    border-radius: 10px;
+}
+
+.gitsq {
+    color: #ebede2;
+    font-size: 60px;
+    margin-left: 40%;
+    margin-top: 20%;
+}
+
+.parag4 {
+    font-size: 25px;
+    margin-left: 35%;
+    margin-top: 0%;
+}
+
+.mongodb {
+    position: absolute;
+    background-color: rgb(216, 126, 216);
+    height: 25vh;
+    width: 40vh;
+    top: 40vh;
+    left: 100vh;
+    border-radius: 10px;
+}
+
+.github {
+    color: #60625a;
+    font-size: 60px;
+    margin-left: 40%;
+    margin-top: 20%;
+}
+
+.parag5 {
+    font-size: 25px;
+    margin-left: 38%;
+    margin-top: 0%;
+}
+
+.parag:hover {
+    color: aqua;
+}
+.parag1:hover{
+    color: aqua;
+}
+.parag2:hover{
+    color: aqua;
+}
+.parag3:hover{
+    color: aqua;
+}
+.parag4:hover{
+    color: aqua;
+}
+.parag5:hover{
+    color: aqua;
+}
+
+.html:hover {
+    transform: scale(1.05);
+}
+
+.css:hover {
+    transform: scale(1.05);
+}
+
+.javascript:hover {
+    transform: scale(1.05);
+}
+
+.react:hover {
+    transform: scale(1.05);
+}
+
+.node:hover {
+    transform: scale(1.05);
+}
+
+.mongodb:hover {
+
+    transform: scale(1.05);
+}
+
+.skill1:hover {
+    transform: scale(1.05);
+}

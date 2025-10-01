@@ -1,0 +1,181 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.cont-4 {
+    height: 100vh;
+    background-color: rgb(35, 68, 58);
+    position: relative;
+}
+
+.education0 {
+    position: absolute;
+    top: 60PX;
+    left: 80vh;
+    font-size: 30px;
+
+}
+
+.education1 {
+    position: absolute;
+    height: 30vh;
+    width: 80vh;
+    top: 17vh;
+    left: 13vh;
+    background-color: rgba(45, 77, 67, 0.831);
+    border-radius: 10px;
+}
+
+.education2 {
+    position: absolute;
+    height: 30vh;
+    width: 80vh;
+    top: 17vh;
+    left: 100vh;
+    background-color:  rgba(45, 77, 67, 0.831);
+    border-radius: 10px;
+}
+
+.education3 {
+    position: absolute;
+    height: 30vh;
+    width: 80vh;
+    top: 60vh;
+    left: 55vh;
+    background-color:  rgba(45, 77, 67, 0.831);
+    border-radius: 10px;
+}
+
+.education1:hover {
+    transform: scale(1.05);
+}
+
+.education2:hover {
+    transform: scale(1.05);
+}
+
+.education3:hover {
+    transform: scale(1.05);
+}
+
+.cl10 {
+    position: absolute;
+    top: 25px;
+    left: 15px;
+    font-size: 25px;
+    color:black;
+}
+
+.cla10 {
+    position: absolute;
+    top: 50px;
+    left: 15px;
+    font-size: 20px;
+
+}
+
+.cla11 {
+    position: absolute;
+    top: 60px;
+    left: 15px;
+    font-size: 20px;
+
+}
+
+.cla12 {
+    position: absolute;
+    top: 85px;
+    left: 15px;
+    font-size: 20px;
+}
+
+.cla13 {
+    position: absolute;
+    top: 110px;
+    left: 15px;
+    font-size: 20px;
+}
+
+.cla14 {
+    position: absolute;
+    top: 135px;
+    left: 15px;
+    font-size: 20px;
+}
+
+.class12 {
+    position: absolute;
+    top: 25px;
+    left: 15px;
+    font-size: 25px;
+    color:black;
+}
+
+.class13 {
+    position: absolute;
+    top: 60px;
+    left: 15px;
+    font-size: 20px;
+}
+
+.class14 {
+    position: absolute;
+    top: 85px;
+    left: 15px;
+    font-size: 20px;
+}
+
+.class15 {
+    position: absolute;
+    top: 110px;
+    left: 15px;
+    font-size: 20px;
+}
+
+.class16 {
+    position: absolute;
+    top: 135px;
+    left: 15px;
+    font-size: 20px
+}
+
+.bca1 {
+    position: absolute;
+    top: 25px;
+    left: 15px;
+    font-size: 22px;
+    color: black;
+}
+
+.bca2 {
+    position: absolute;
+    top: 60px;
+    left: 15px;
+    font-size: 20px;
+    
+}
+
+.bca3 {
+    position: absolute;
+    top: 85px;
+    left: 15px;
+    font-size: 20px;
+    
+}
+
+.bca4 {
+    position: absolute;
+    top: 110px;
+    left: 15px;
+    font-size: 20px;
+    
+}
+
+.bca5 {
+    position: absolute;
+    top: 135px;
+    left: 15px;
+    font-size: 20px;
+    
+}

@@ -1,0 +1,169 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.cont-6 {
+  min-height: 100vh;
+  background-color: rgb(35, 68, 58);
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.contact0 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.contact-box {
+  display: flex;
+  gap: 150px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Left Side */
+.contact1 {
+  flex: 1;
+  background-color: rgba(0, 0, 0, 0.562);
+  border-radius: 10px;
+  padding: 30px;
+  color: white;
+  min-height:80vh;
+}
+
+.gh, .hgf, .email {
+  font-size: 18px;
+  margin-bottom:35px;
+}
+
+.ghh, .ghj, .jhg {
+  font-size: 22px;
+  margin-bottom:70px;
+  color: #ddd;
+}
+
+.social-title {
+  margin-top:80px;
+  font-size: 25px;
+}
+
+.icon1 {
+  display: flex;
+  gap:35px;
+  margin-top:25px;
+}
+
+.icon1 a {
+  font-size: 35px;
+  color: white;
+  text-decoration: none;
+}
+
+.icon1 a:hover {
+  color: #00bcd4;
+}
+
+/* Right Side */
+.contact2 {
+  flex: 2;
+  background-color: rgba(0, 0, 0, 0.562);
+  border-radius: 10px;
+  padding: 30px;
+  color: white;
+  min-height: 80vh;
+}
+
+.contact2 label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom:40px;
+}
+
+.input-box input,
+.input-box textarea {
+  width: 100%;
+  padding: 12px 45px 12px 15px; /* right padding for icon */
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  background: aliceblue;
+  color: black;
+}
+
+.input-box textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.input-box .icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray;
+  font-size: 18px;
+  pointer-events: none;
+}
+
+.h55 {
+  background: black;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.h55:hover {
+  background: #333;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 992px) {
+  .contact-box {
+    flex-direction: column;
+  }
+
+  .contact1, .contact2 {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .contact1 {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact0 {
+    font-size: 28px;
+  }
+
+  .input-box input,
+  .input-box textarea {
+    font-size: 14px;
+  }
+
+  .h55 {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+.contact-box:hover{
+  transform: scale(1.05);
+}
+.h55:hover{
+ transform: scale(1.05); 
+}
+
+
