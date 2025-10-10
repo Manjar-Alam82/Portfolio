@@ -1,12 +1,12 @@
 
-
-import About from './components/about/about'
-import Contact from './components/Contact/contact'
-import Education from './components/Education/education'
-import Home from './components/home/home'
-import Navbar from './components/navbar/navbar'
-import Project from './components/Project/project'
-import Skills from './components/Skills/skills'
+import React from "react"
+import { BrowserRouter, Route, Routes } from "react-router-dom"
+import HomePage from "./Pages/HomePage/HomePage"
+import AboutPage from "./Pages/AboutPage/AboutPage"
+import SkillPage from "./Pages/SkillPage/SkillPage"
+import ContactPage from "./Pages/ContactPage/ContactPage"
+import EducationPage from "./Pages/EducationPage/EducationPage"
+import ProjectPage from "./Pages/ProjectPage/ProjectPage"
 
 
 
@@ -16,13 +16,17 @@ function App() {
 
   return (
     <>
-      <Navbar />
-      <Home />
-      <About />
-      <Skills />
-      <Education />
-      <Project />
-      <Contact />
+<BrowserRouter>
+<Routes>
+   <Route path ='/' element ={ <HomePage/>}/>
+   <Route path ='/about' element ={ <AboutPage/>}/>
+   <Route path ='/skill' element ={ <SkillPage/>}/>
+   <Route path ='/education' element ={ <EducationPage/>}/>
+   <Route path ='/project' element ={ <ProjectPage/>}/>
+   <Route path ='/contact' element ={ <ContactPage/>}/>
+   
+</Routes>
+</BrowserRouter>
     </>
   )
 }

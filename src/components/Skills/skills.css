@@ -1,219 +1,128 @@
 * {
-    padding: 0;
-    margin: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 .cont-3 {
-    height: 100vh;
-    background-color: rgba(42, 84, 72, 0.87);
-    position: relative;
+  min-height: 100vh;
+  background-color: rgb(212, 239, 231);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 4rem 2rem;
 }
 
 .skill {
-    position: absolute;
-    top: 60px;
-    left: 85vh;
-    color: black;
-    align-items: center;
+  color: black;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 2.5rem;
 }
 
-.skill1 {
-    position: absolute;
-    height: 75vh;
-    width: 150vh;
-    background-color: rgba(21, 23, 22, 0.708);
-    top: 17vh;
-    left: 25vh;
-    border-radius: 10px;
-
+/* ---------- Grid Layout ---------- */
+.skill-grid {
+  background-color: rgb(191, 220, 212);
+  border-radius: 10px;
+  padding: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  /* grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: repeat( 3,1fr); */
+  gap: 2rem;
+  width: 100%;
+  max-width: 1100px;
+  justify-items: center;
 }
 
-.html {
-    position: absolute;
-    background-color: rgb(255, 140, 0);
-    height: 25vh;
-    width: 40vh;
-    top: 5vh;
-    left: 8vh;
-    border-radius: 10px;
-
-
+/* ---------- Skill Cards ---------- */
+.skill-card {
+  height: 200px;
+  width: 300px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
 }
 
-.fah-icon {
-    color: #fff;
-    font-size: 60px;
-    margin-left: 40%;
-    margin-top: 20%;
-
+.skill-card:hover {
+  transform: scale(1.05);
 }
 
-.parag {
-    font-size: 25px;
-    margin-left: 38%;
-    margin-top: 0%;
-
+/* ---------- Icon ---------- */
+.skill-icon {
+  font-size: 60px;
+  color: #fff;
+  margin-bottom: 15px;
 }
 
-.css {
-    position: absolute;
-    background-color: rgb(64, 64, 234);
-    height: 25vh;
-    width: 40vh;
-    top: 40vh;
-    left: 8vh;
-    border-radius: 10px;
+/* ---------- Text ---------- */
+.skill-name {
+  font-size: 22px;
+  font-weight: 500;
+  color: #000;
+  transition: color 0.3s ease;
 }
 
-.fac-icon {
-    color: #8cc0c2;
-    font-size: 60px;
-    margin-left: 40%;
-    margin-top: 20%;
+.skill-name:hover {
+  color: aqua;
 }
 
-.parag1 {
-    font-size: 25px;
-    margin-left: 38%;
-    margin-top: 0%;
+/* ---------- Adjust colors for light backgrounds ---------- */
+.skill-card:nth-child(3) .skill-icon {
+  color: #b7c28c;
+}
+.skill-card:nth-child(4) .skill-icon {
+  color: #5d6d1c;
+}
+.skill-card:nth-child(6) .skill-icon {
+  color: #60625a;
 }
 
-.javascript {
-    position: absolute;
-    background-color: yellow;
-    height: 25vh;
-    width: 40vh;
-    top: 5vh;
-    left: 53vh;
-    border-radius: 10px;
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .skill {
+    font-size: 2rem;
+  }
+
+  /* .skill-grid {
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .skill-card {
+    width: 180px;
+    height: 180px;
+  } */
+
+  .skill-icon {
+    font-size: 50px;
+  }
+
+  .skill-name {
+    font-size: 18px;
+  }
 }
 
-.javascript6 {
-    color: #b7c28c;
-    font-size: 60px;
-    margin-left: 40%;
-    margin-top: 20%;
-}
+@media (max-width: 480px) {
+  .skill {
+    font-size: 1.8rem;
+  }
 
-.parag2 {
-    font-size: 25px;
-    margin-left: 35%;
-    margin-top: 0%;
-}
+  .skill-card {
+    width: 160px;
+    height: 160px;
+  }
 
-.react {
-    position: absolute;
-    background-color: white;
-    height: 25vh;
-    width: 40vh;
-    top: 40vh;
-    left: 53vh;
-    border-radius: 10px;
-}
+  .skill-icon {
+    font-size: 45px;
+  }
 
-.loreact {
-    color: #5d6d1c;
-    font-size: 60px;
-    margin-left: 40%;
-    margin-top: 20%;
-}
-
-.parag3 {
-    font-size: 25px;
-    margin-left: 38%;
-    margin-top: 0%;
-}
-
-.node {
-    position: absolute;
-    background-color: rgb(151, 17, 144);
-    height: 25vh;
-    width: 40vh;
-    top: 5vh;
-    left: 100vh;
-    border-radius: 10px;
-}
-
-.gitsq {
-    color: #ebede2;
-    font-size: 60px;
-    margin-left: 40%;
-    margin-top: 20%;
-}
-
-.parag4 {
-    font-size: 25px;
-    margin-left: 35%;
-    margin-top: 0%;
-}
-
-.mongodb {
-    position: absolute;
-    background-color: rgb(216, 126, 216);
-    height: 25vh;
-    width: 40vh;
-    top: 40vh;
-    left: 100vh;
-    border-radius: 10px;
-}
-
-.github {
-    color: #60625a;
-    font-size: 60px;
-    margin-left: 40%;
-    margin-top: 20%;
-}
-
-.parag5 {
-    font-size: 25px;
-    margin-left: 38%;
-    margin-top: 0%;
-}
-
-.parag:hover {
-    color: aqua;
-}
-.parag1:hover{
-    color: aqua;
-}
-.parag2:hover{
-    color: aqua;
-}
-.parag3:hover{
-    color: aqua;
-}
-.parag4:hover{
-    color: aqua;
-}
-.parag5:hover{
-    color: aqua;
-}
-
-.html:hover {
-    transform: scale(1.05);
-}
-
-.css:hover {
-    transform: scale(1.05);
-}
-
-.javascript:hover {
-    transform: scale(1.05);
-}
-
-.react:hover {
-    transform: scale(1.05);
-}
-
-.node:hover {
-    transform: scale(1.05);
-}
-
-.mongodb:hover {
-
-    transform: scale(1.05);
-}
-
-.skill1:hover {
-    transform: scale(1.05);
+  .skill-name {
+    font-size: 16px;
+  }
 }
