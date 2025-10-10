@@ -1,0 +1,99 @@
+.footer {
+  width: 100%;
+  background: linear-gradient(135deg, #021a1a, #033d35, #046956);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ✨ Glowing border animation */
+.footer::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(from 180deg, #0cb48f, #22f5d6, #0cb48f);
+  animation: rotate 6s linear infinite;
+  opacity: 0.15;
+}
+@keyframes rotate {
+  100% { transform: rotate(360deg); }
+}
+
+/* Content stays on top */
+.footer-content {
+  position: relative;
+  z-index: 2;
+}
+
+.footer-logo {
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+.footer-logo span {
+  color: #00ffc8;
+}
+
+.footer-text {
+  font-size: 16px;
+  color: #c9f8ed;
+  margin-bottom: 30px;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.social-links a {
+  font-size: 28px;
+  color: #00ffc8;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 12px;
+  border-radius: 50%;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0, 255, 200, 0.2);
+}
+
+.social-links a:hover {
+  transform: scale(1.2);
+  color: white;
+  box-shadow: 0 0 20px rgba(0, 255, 200, 0.6);
+  background: rgba(0, 255, 200, 0.2);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 20px;
+}
+
+.footer-bottom p {
+  font-size: 15px;
+  color: #b9f8e8;
+}
+
+.footer-bottom span {
+  color: #00ffc8;
+  font-weight: 600;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .footer-logo {
+    font-size: 28px;
+  }
+  .social-links a {
+    font-size: 22px;
+  }
+}

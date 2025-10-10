@@ -1,169 +1,140 @@
 * {
-  padding: 0;
   margin: 0;
+  padding: 0;
   box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
 
-.cont-6 {
+.contact-section {
+  background: linear-gradient(135deg, #c8f2e0, #e0f7f4);
+  padding: 80px 10%;
   min-height: 100vh;
-  background-color: rgb(35, 68, 58);
-  padding: 40px;
-  font-family: Arial, sans-serif;
+  color: #222;
 }
 
-.contact0 {
+.contact-title {
   text-align: center;
   font-size: 40px;
-  margin-bottom: 30px;
+  font-weight: 700;
+  color: #054d3b;
+  margin-bottom: 50px;
 }
 
-.contact-box {
+.contact-container {
   display: flex;
-  gap: 150px;
-  justify-content: center;
+  justify-content: space-between;
   align-items: flex-start;
+  gap: 50px;
+  flex-wrap: wrap;
 }
 
-/* Left Side */
-.contact1 {
+/* LEFT SIDE */
+.contact-info {
   flex: 1;
-  background-color: rgba(0, 0, 0, 0.562);
-  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
   padding: 30px;
-  color: white;
-  min-height:80vh;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  min-width: 300px;
 }
 
-.gh, .hgf, .email {
-  font-size: 18px;
-  margin-bottom:35px;
-}
-
-.ghh, .ghj, .jhg {
-  font-size: 22px;
-  margin-bottom:70px;
-  color: #ddd;
-}
-
-.social-title {
-  margin-top:80px;
-  font-size: 25px;
-}
-
-.icon1 {
+.info-item {
   display: flex;
-  gap:35px;
-  margin-top:25px;
+  align-items: center;
+  margin-bottom: 25px;
 }
 
-.icon1 a {
-  font-size: 35px;
-  color: white;
-  text-decoration: none;
+.info-item .icon {
+  font-size: 30px;
+  color: #046956;
+  margin-right: 15px;
 }
 
-.icon1 a:hover {
-  color: #00bcd4;
-}
-
-/* Right Side */
-.contact2 {
-  flex: 2;
-  background-color: rgba(0, 0, 0, 0.562);
-  border-radius: 10px;
-  padding: 30px;
-  color: white;
-  min-height: 80vh;
-}
-
-.contact2 label {
-  display: block;
-  margin-bottom: 5px;
-  font-weight: bold;
-}
-
-.input-box {
-  position: relative;
-  margin-bottom:40px;
-}
-
-.input-box input,
-.input-box textarea {
-  width: 100%;
-  padding: 12px 45px 12px 15px; /* right padding for icon */
-  border-radius: 10px;
-  border: none;
-  font-size: 16px;
-  background: aliceblue;
-  color: black;
-}
-
-.input-box textarea {
-  min-height: 120px;
-  resize: none;
-}
-
-.input-box .icon {
-  position: absolute;
-  right: 15px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: gray;
+.info-item h4 {
   font-size: 18px;
-  pointer-events: none;
+  font-weight: 600;
+  margin-bottom: 5px;
 }
 
-.h55 {
-  background: black;
-  color: white;
-  padding: 12px 20px;
-  border: none;
-  border-radius: 8px;
+.socials {
+  margin-top: 40px;
+}
+
+.socials h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.social-icons a {
+  font-size: 28px;
+  color: #046956;
+  transition: all 0.3s;
+}
+
+.social-icons a:hover {
+  color: #0cb48f;
+  transform: scale(1.2);
+}
+
+/* RIGHT SIDE */
+.contact-form {
+  flex: 1.3;
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  min-width: 300px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #0cb48f;
+  border-radius: 10px;
   font-size: 16px;
-  cursor: pointer;
+  outline: none;
+  background: #f8fffc;
   transition: 0.3s;
 }
 
-.h55:hover {
-  background: #333;
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #046956;
+  box-shadow: 0 0 10px rgba(4, 105, 86, 0.3);
 }
 
-/* ✅ Responsive Design */
-@media (max-width: 992px) {
-  .contact-box {
+.send-btn {
+  background: linear-gradient(135deg, #046956, #0cb48f);
+  color: white;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.send-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(4, 105, 86, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact-container {
     flex-direction: column;
   }
-
-  .contact1, .contact2 {
-    width: 100%;
-    min-height: auto;
-  }
-
-  .contact1 {
-    margin-bottom: 20px;
-  }
 }
-
-@media (max-width: 600px) {
-  .contact0 {
-    font-size: 28px;
-  }
-
-  .input-box input,
-  .input-box textarea {
-    font-size: 14px;
-  }
-
-  .h55 {
-    width: 100%;
-    font-size: 14px;
-  }
-}
-.contact-box:hover{
-  transform: scale(1.05);
-}
-.h55:hover{
- transform: scale(1.05); 
-}
-
-

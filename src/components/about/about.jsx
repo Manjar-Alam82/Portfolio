@@ -1,26 +1,44 @@
-import './About.css';
-
+import React from "react";
+import "./about.css";
+import teamdiscussion from "../../assets/dbm.jpg"
+import teamworking from "../../assets/mdn.jpg"
 function About() {
   return (
-    <div id='about' className="about-container">
-      {/* Left - Image */}
+    <section className="about-section">
+      {/* Left Image with Red Shape */}
       <div className="about-left">
-        <img src="/profile.jpg" alt="Profile" />
+        <div className="red-box-left"></div>
+        <img src={teamdiscussion} alt="Team discussion" />
       </div>
 
-      {/* Right - Text */}
-      <div className="about-right">
-        <h2>About Me</h2>
+      {/* Text Content */}
+      <div className="about-text">
+        <h4>About Me</h4>
+        <h1>
+          I'm <span className="red-text">Manjar</span> <br />
+          Frontend <span className="red-text">Developer</span>
+        </h1>
+        <h3>Based in India</h3>
+
         <p>
-          Hi, I'm Manjar Alam — a passionate developer who loves building
-          modern web applications with React, Node.js, and creative UI designs.
+          Hi! My name is Manjar Alam. I am a Frontend developer and I’m very
+          passionate and dedicated to my work.
         </p>
         <p>
-          I enjoy solving problems and continuously improving my coding skills.
+          With years of experience as a professional Frontend developer and web designer,
+          I’ve acquired the skills and knowledge necessary to make your project
+          a success.
         </p>
-        <button className="about-btn">Download CV</button>
+
+        <button className="download-btn">Download CV ⬇</button>
       </div>
-    </div>
+
+      {/* Right Image with Red Background */}
+      <div className="about-right">
+        <div className="red-box-right"></div>
+        <img src={teamworking} alt="Team working" />
+      </div>
+    </section>
   );
 }
 

@@ -1,74 +1,74 @@
-import './Contact.css';
+import React from "react";
+import "./contact.css";
+import { FaFacebookF, FaLinkedinIn, FaWhatsapp, FaInstagram } from "react-icons/fa";
+import { MdLocationOn, MdEmail, MdCall } from "react-icons/md";
 
 function Contact() {
   return (
-    <div id='Contact' className="cont-6">
-      <h1 className='contact0'> Contact Me </h1>
-      
-      <div className="contact-box">
+    <section className="contact-section" id="contact">
+      <h2 className="contact-title">📬 Get In Touch</h2>
+
+      <div className="contact-container">
         {/* Left Side */}
-        <div className='contact1'>
-          <p className='gh'> 
-            <i className="fas fa-map-marker-alt"></i> MY LOCATION: 
-          </p>
-          <p className='ghh'> New Delhi, Delhi 110025 </p>
+        <div className="contact-info">
+          <div className="info-item">
+            <MdLocationOn className="icon" />
+            <div>
+              <h4>Location</h4>
+              <p>New Delhi, Delhi 110025</p>
+            </div>
+          </div>
 
-          <p className='hgf'> 
-            <i className="fas fa-headphones"></i> CONTACT NUMBER: 
-          </p>
-          <p className='ghj'> +918252486411 </p>
+          <div className="info-item">
+            <MdCall className="icon" />
+            <div>
+              <h4>Phone</h4>
+              <p>+91 82524 86411</p>
+            </div>
+          </div>
 
-          <p className='email'> 
-            <i className="fas fa-envelope"></i> EMAIL US: 
-          </p>
-          <p className='jhg'> manjarmd690@gmail.com </p>
-          
-          <h4 className="social-title">SOCIALS</h4>
-          <ul className='icon1'>
-            <li><a href="www.facebook.com"><i className="fab fa-facebook-f"></i></a></li>
-            <li><a href="#"><i className="fab fa-twitter"></i></a></li>
-            <li><a href="#"><i className="fab fa-linkedin-in"></i></a></li>
-            <li><a href="#"><i className="fab fa-github"></i></a></li>
-          </ul>
+          <div className="info-item">
+            <MdEmail className="icon" />
+            <div>
+              <h4>Email</h4>
+              <p>manjarmd690@gmail.com</p>
+            </div>
+          </div>
+
+          <div className="socials">
+            <h4>Follow Me</h4>
+            <div className="social-icons">
+              <a href="#"><FaLinkedinIn /></a>
+              <a href="#"><FaWhatsapp /></a>
+              <a href="#"><FaInstagram /></a>
+              <a href="#"><FaFacebookF /></a>
+            </div>
+          </div>
         </div>
 
         {/* Right Side */}
-        <div className='contact2'>
+        <div className="contact-form">
           <form>
-            <label className='hi'>FULL NAME </label>
-            <div className="input-box">
-              <input type="text" placeholder=' Enter your name' />
-              <i className="fas fa-user icon"></i>
+            <div className="input-group">
+              <input type="text" placeholder="Your Name" required />
             </div>
-
-            <label className='hhh'> EMAIL ADDRESS </label>
-            <div className="input-box">
-              <input type="email" placeholder=' Enter your email' />
-              <i className="fas fa-envelope icon"></i>
+            <div className="input-group">
+              <input type="email" placeholder="Your Email" required />
             </div>
-
-            <label className='h12'> SUBJECT </label>
-            <div className="input-box">
-              <input type="text" placeholder=' Enter your subject' />
-              <i className="fas fa-user icon"></i>
+            <div className="input-group">
+              <input type="text" placeholder="Subject" required />
             </div>
-
-            <label className='h43'> YOUR MESSAGE </label>
-            <div className="input-box">
-              <textarea placeholder=' Enter your message'></textarea>
-              <i className="fas fa-comment-dots icon"></i>
+            <div className="input-group">
+              <textarea placeholder="Your Message" rows="5" required></textarea>
             </div>
-
-            <button className='h55'> 
-              Send Your Message <i className="fas fa-paper-plane"></i>
+            <button type="submit" className="send-btn">
+              Send Message 🚀
             </button>
           </form>
         </div>
       </div>
-    </div>
-  )
+    </section>
+  );
 }
+
 export default Contact;
-
-
-
