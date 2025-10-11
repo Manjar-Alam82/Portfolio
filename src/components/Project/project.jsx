@@ -1,15 +1,20 @@
 import React, { useState } from "react";
 import "./project.css";
+import project1 from "../../assets/pro2.png"
+import project2 from "../../assets/project1.png"
+import project3 from "../../assets/pro3.png"
+import project4 from "../../assets/pro4.png"
 
 function Project() {
   const [selectedImage, setSelectedImage] = useState(null);
 
-  const projects = [
-    { id: 1, img: "src/assets/pro2.png", title: "Portfolio Website" },
-    { id: 2, img: "src/assets/project1.png", title: "E-commerce UI" },
-    { id: 3, img: "src/assets/pro3.png", title: "Weather App" },
-    { id: 4, img: "src/assets/pro4.png", title: "Restaurant Landing Page" },
-  ];
+const projects = [
+  { id: 1, img: project1, title: "Portfolio Website" },
+  { id: 2, img: project2, title: "E-commerce UI" },
+  { id: 3, img: project3, title: "Weather App" },
+  { id: 4, img: project4, title: "Restaurant Landing Page" },
+];
+
 
   return (
     <div className="project-section">
