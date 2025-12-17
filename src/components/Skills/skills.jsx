@@ -1,37 +1,65 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import {
-  FaCss3Alt,
-  FaGithubSquare,
-  FaGitSquare,
   FaHtml5,
+  FaCss3Alt,
+  FaGitAlt,
+  FaGithub,
 } from "react-icons/fa";
-import "./skills.css";
 import { TbBrandJavascript } from "react-icons/tb";
 import { IoLogoReact } from "react-icons/io5";
+import "./skills.css";
+
+const skills = [
+  { name: "HTML5", percent: 90, icon: <FaHtml5 /> },
+  { name: "CSS3", percent: 85, icon: <FaCss3Alt /> },
+  { name: "JavaScript", percent: 80, icon: <TbBrandJavascript /> },
+  { name: "React.js", percent: 75, icon: <IoLogoReact /> },
+  { name: "Git", percent: 70, icon: <FaGitAlt /> },
+  { name: "GitHub", percent: 72, icon: <FaGithub /> },
+];
 
 function Skills() {
-  const skills = [
-    { name: "HTML5", icon: <FaHtml5 />, color: "rgb(255, 140, 0)" },
-    { name: "CSS3", icon: <FaCss3Alt />, color: "rgb(64, 64, 234)" },
-    { name: "JavaScript", icon: <TbBrandJavascript />, color: "yellow" },
-    { name: "React.js", icon: <IoLogoReact />, color: "white" },
-    { name: "Git", icon: <FaGitSquare />, color: "rgb(151, 17, 144)" },
-    { name: "Github", icon: <FaGithubSquare />, color: "rgb(216, 126, 216)" },
-  ];
+  const glowRef = useRef(null);
+
+  useEffect(() => {
+    const glow = glowRef.current;
+
+    const moveGlow = (e) => {
+      glow.style.background = `radial-gradient(
+        200px at ${e.clientX}px ${e.clientY}px,
+        rgba(56,189,248,0.22),
+        transparent 90%
+      )`;
+    };
+
+    window.addEventListener("mousemove", moveGlow);
+    return () => window.removeEventListener("mousemove", moveGlow);
+  }, []);
 
   return (
-    <div className="cont-3">
-      <h1 className="skill">SKILLS HUB</h1>
+    <section className="skills-section">
+      {/* cursor glow */}
+      <div className="cursor-glow" ref={glowRef}></div>
 
-      <div className="skill-grid">
-        {skills.map((item, index) => (
-          <div key={index} className="skill-card" style={{ backgroundColor: item.color }}>
-            <div className="skill-icon">{item.icon}</div>
-            <p className="skill-name">{item.name}</p>
+      <h1 className="skills-title">SKILLS</h1>
+
+      <div className="skills-grid">
+        {skills.map((skill, index) => (
+          <div className="skill-badge" key={index}>
+            <div className="badge-circle">
+              <div
+                className="progress-ring"
+                style={{ "--percent": skill.percent }}
+              />
+              <div className="badge-icon">{skill.icon}</div>
+            </div>
+
+            <h3>{skill.percent}%</h3>
+            <p>{skill.name}</p>
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }
 

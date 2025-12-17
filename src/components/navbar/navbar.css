@@ -1,136 +1,145 @@
+/* ========== RESET ========== */
 * {
-  padding: 0;
   margin: 0;
+  padding: 0;
   box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
 }
 
-nav {
+/* ========== GLOBAL THEME (PROJECT SAME) ========== */
+:root {
+  --bg-gradient: linear-gradient(135deg, #020617, #0f172a);
+  --btn-gradient: linear-gradient(135deg, #38bdf8, #22c55e);
+  --accent: #38bdf8;
+  --accent-2: #22c55e;
+  --text-main: #ffffff;
+  --text-soft: #cbd5f5;
+  --glass: rgba(255, 255, 255, 0.08);
+}
+
+/* ========== NAVBAR WRAPPER ========== */
+.navbar-wrapper {
   position: fixed;
   top: 0;
-  left: 0;
   width: 100%;
   z-index: 1000;
+  background: var(--bg-gradient);
+  transition: 0.4s ease;
+}
+
+.navbar-wrapper.scrolled {
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  height: 75px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 35px;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  height: 60px;
-  padding: 0 50px;
-  background-color: rgb(202, 240, 228);
+  justify-content: space-between;
 }
 
-.main {
-  font-size: 25px;
-}
-
-/* ---------- Logo ---------- */
+/* ========== LOGO ========== */
 .logo {
-  color: black;
+  font-size: 30px;
   font-weight: 700;
+  color: var(--text-main);
 }
 
-/* ---------- Links ---------- */
+.logo span {
+  color: var(--accent);
+}
+
+/* ========== LINKS ========== */
 .nav-links {
-  display: flex;
-  gap: 15px;
   list-style: none;
-  margin-left: 15%;
-  transition: all 0.3s ease-in-out;
-}
-
-.nav-links li {
-  padding: 8px 20px;
-  border-radius: 3px;
-  transition: 0.3s;
+  display: flex;
+  gap: 40px;
 }
 
 .nav-links li a {
   text-decoration: none;
-  color: black;
-}
-
-.nav-links li:hover {
-  background: red;
-}
-
-.nav-links li:hover a {
-  color: white;
-}
-
-/* ---------- Github Button ---------- */
-.git1 {
-  /* background-color: black; */
-   background: linear-gradient(135deg, #046956, #0cb48f);
-  color: white;
-  height: 45px;
-  width: 120px;
-  border-radius: 25px;
   font-size: 17px;
-  border: none;
-  cursor: pointer;
-  transition: 0.3s ease;
+  color: var(--text-soft);
+  position: relative;
+  transition: 0.3s;
 }
 
-.git1:hover {
-  background-color: red;
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: var(--btn-gradient);
+  transition: 0.3s;
 }
 
-/* ---------- Hamburger ---------- */
+.nav-links li a:hover {
+  color: var(--accent);
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* ========== GITHUB BUTTON ========== */
+.github-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  border-radius: 30px;
+  background: var(--btn-gradient);
+  color: #020617;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.github-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.6);
+}
+
+/* ========== HAMBURGER ========== */
 .hamburger {
   display: none;
   font-size: 28px;
+  color: var(--text-main);
   cursor: pointer;
-  color: black;
 }
 
-/* ---------- Responsive Styles ---------- */
+/* ========== RESPONSIVE ========== */
 @media (max-width: 900px) {
-  nav {
-    padding: 0 25px;
-  }
-
   .hamburger {
     display: block;
   }
 
   .nav-links {
     position: fixed;
-    top: 60px;
+    top: 75px;
     right: -100%;
     width: 100%;
-    height: calc(100vh - 60px);
-    background: rgb(202, 240, 228);
+    height: calc(100vh - 75px);
+    background: var(--bg-gradient);
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 25px;
-    transition: right 0.4s ease-in-out;
+    gap: 35px;
+    transition: 0.4s ease;
   }
 
   .nav-links.open {
     right: 0;
   }
 
-  .nav-links li {
-    padding: 10px 0;
-    width: 100%;
-    text-align: center;
-  }
-
-  .git1 {
-    display: none; /* Hide GitHub button on small screens */
-  }
-}
-
-@media (max-width: 480px) {
-  .logo {
-    font-size: 20px;
-  }
-
-  .hamburger {
-    font-size: 25px;
-  }
-
-  .nav-links li a {
-    font-size: 18px;
+  .github-btn {
+    display: none;
   }
 }

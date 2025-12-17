@@ -1,39 +1,62 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import "./about.css";
-import teamdiscussion from "../../assets/dbm.jpg"
-import teamworking from "../../assets/mdn.jpg"
+import teamdiscussion from "../../assets/dbm.jpg";
+import teamworking from "../../assets/mdn.jpg";
+
 function About() {
+  const glowRef = useRef(null);
+
+  useEffect(() => {
+    const glow = glowRef.current;
+
+    const moveGlow = (e) => {
+      glow.style.background = `radial-gradient(
+        200px at ${e.clientX}px ${e.clientY}px,
+        rgba(56,189,248,0.22),
+        transparent 90%
+      )`;
+    };
+
+    window.addEventListener("mousemove", moveGlow);
+    return () => window.removeEventListener("mousemove", moveGlow);
+  }, []);
+
   return (
     <section className="about-section">
-      {/* Left Image with Red Shape */}
+      {/* cursor glow */}
+      <div className="cursor-glow" ref={glowRef}></div>
+
+      {/* LEFT IMAGE */}
       <div className="about-left">
         <div className="red-box-left"></div>
         <img src={teamdiscussion} alt="Team discussion" />
       </div>
 
-      {/* Text Content */}
+      {/* TEXT */}
       <div className="about-text">
-        <h4>About Me</h4>
+        <h4>ABOUT ME</h4>
+
         <h1>
-          I'm <span className="red-text">Manjar</span> <br />
-          Frontend <span className="red-text">Developer</span>
+          I'm <span className="accent">Manjar</span> <br />
+          Frontend <span className="accent">Developer</span>
         </h1>
+
         <h3>Based in India</h3>
 
         <p>
           Hi! My name is Manjar Alam. I am a Frontend developer and I’m very
           passionate and dedicated to my work.
         </p>
+
         <p>
-          With years of experience as a professional Frontend developer and web designer,
-          I’ve acquired the skills and knowledge necessary to make your project
-          a success.
+          I specialize in building modern, animated and performance-focused
+          web applications using React and latest UI techniques.
         </p>
 
         <button className="download-btn">Download CV ⬇</button>
       </div>
 
-      {/* Right Image with Red Background */}
+      {/* RIGHT IMAGE */}
       <div className="about-right">
         <div className="red-box-right"></div>
         <img src={teamworking} alt="Team working" />

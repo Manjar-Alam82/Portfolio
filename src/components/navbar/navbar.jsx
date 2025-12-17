@@ -1,50 +1,54 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import "./navbar.css";
 import { FaGithub, FaBars, FaTimes } from "react-icons/fa";
 
 function Navbar() {
-  const [isOpen, setIsOpen] = useState(false);
+  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
-  const toggleMenu = () => setIsOpen(!isOpen);
-  const closeMenu = () => setIsOpen(false);
+  useEffect(() => {
+    const onScroll = () => {
+      setScrolled(window.scrollY > 20);
+    };
+    window.addEventListener("scroll", onScroll);
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   return (
-    <div className="main">
-      <nav>
-        <h2 className="logo">Manjar Alam</h2>
+    <header className={`navbar-wrapper ${scrolled ? "scrolled" : ""}`}>
+      <nav className="navbar">
+        {/* Logo */}
+        <h2 className="logo">
+          Manjar<span>Alam</span>
+        </h2>
 
-        {/* Hamburger Icon */}
-        <div className="hamburger" onClick={toggleMenu}>
-          {isOpen ? <FaTimes /> : <FaBars />}
+        {/* Hamburger */}
+        <div className="hamburger" onClick={() => setOpen(!open)}>
+          {open ? <FaTimes /> : <FaBars />}
         </div>
 
-        {/* Navigation Links */}
-        <ul className={isOpen ? "nav-links open" : "nav-links"}>
-          <li>
-            <a href="/" onClick={closeMenu}>Home</a>
-          </li>
-          <li>
-            <a href="/about" onClick={closeMenu}>About</a>
-          </li>
-          <li>
-            <a href="/skill" onClick={closeMenu}>Skills</a>
-          </li>
-          <li>
-            <a href="/education" onClick={closeMenu}>Education</a>
-          </li>
-          <li>
-            <a href="/project" onClick={closeMenu}>Project</a>
-          </li>
-          <li>
-            <a href="/contact" onClick={closeMenu}>Contact Us</a>
-          </li>
+        {/* Links */}
+        <ul className={`nav-links ${open ? "open" : ""}`}>
+          {["Home", "About", "Skills", "Education", "Projects", "Contact"].map(
+            (item) => (
+              <li key={item}>
+                <a
+                  href={`/${item.toLowerCase()}`}
+                  onClick={() => setOpen(false)}
+                >
+                  {item}
+                </a>
+              </li>
+            )
+          )}
         </ul>
 
-        <button className="git1">
-          <FaGithub /> Github
-        </button>
+        {/* Github */}
+        <a className="github-btn" href="#">
+          <FaGithub /> GitHub
+        </a>
       </nav>
-    </div>
+    </header>
   );
 }
 

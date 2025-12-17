@@ -4,27 +4,44 @@
   box-sizing: border-box;
 }
 
+/* ===== SECTION ===== */
 .education-section {
-  background: linear-gradient(135deg, #d4efe7, #bfe0d4);
+  position: relative;
+  min-height: 100vh;
+  background: var(--bg-gradient);
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 100px 20px;
-  font-family: 'Poppins', sans-serif;
+  padding: 6rem 2rem;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
 }
 
+/* ===== CURSOR GLOW ===== */
+.cursor-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  transition: background 0.1s;
+  z-index: 0;
+}
+
+/* ===== TITLE ===== */
 .education-title {
-  font-size: 2.2rem;
+  position: relative;
+  z-index: 2;
+  font-size: 2.4rem;
   font-weight: 600;
-  color: #1c3d35;
-  margin-bottom: 50px;
-  border-bottom: 3px solid #3a7c6e;
-  padding-bottom: 10px;
+  color: var(--accent);
+  margin-bottom: 4rem;
+  letter-spacing: 2px;
   text-transform: uppercase;
-  letter-spacing: 1px;
 }
 
+/* ===== GRID ===== */
 .education-grid {
+  position: relative;
+  z-index: 2;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 30px;
@@ -32,13 +49,17 @@
   max-width: 1100px;
 }
 
+/* ===== CARD ===== */
 .education-card {
-  background: #ffffff;
-  border-radius: 15px;
-  padding: 25px 30px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 26px 30px;
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.35),
+    0 0 30px rgba(12,180,143,0.25);
   transition: all 0.4s ease;
-  border-left: 6px solid #3a7c6e;
+  border-left: 5px solid var(--accent);
   position: relative;
   overflow: hidden;
 }
@@ -46,62 +67,57 @@
 .education-card::before {
   content: "";
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 0%;
-  height: 100%;
-  background: rgba(58, 124, 110, 0.1);
-  transition: width 0.4s ease;
-  z-index: 0;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(12,180,143,0.15),
+    transparent
+  );
+  transform: translateX(-100%);
+  transition: 0.6s;
 }
 
 .education-card:hover::before {
-  width: 100%;
+  transform: translateX(100%);
 }
 
 .education-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 8px 25px rgba(58, 124, 110, 0.2);
+  transform: translateY(-12px) scale(1.03);
 }
 
+/* ===== TEXT ===== */
 .education-card h3 {
   font-size: 1.3rem;
-  color: #1b3a32;
+  color: var(--text-main);
   margin-bottom: 10px;
-  position: relative;
-  z-index: 1;
 }
 
 .edu-degree {
   font-weight: 600;
-  color: #3a7c6e;
+  color: var(--accent);
   margin-bottom: 8px;
-  position: relative;
-  z-index: 1;
 }
 
 .education-card p {
-  color: #333;
-  margin: 4px 0;
+  color: var(--text-soft);
   font-size: 0.95rem;
-  line-height: 1.4;
-  position: relative;
-  z-index: 1;
+  line-height: 1.5;
 }
 
 .edu-desc {
   margin-top: 10px;
-  color: #444;
   font-style: italic;
+  opacity: 0.9;
 }
 
-/* Responsive */
+/* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
   .education-title {
-    font-size: 1.8rem;
+    font-size: 2rem;
   }
 
   .education-card {
-    padding: 20px;
+    padding: 22px;
   }
 }
