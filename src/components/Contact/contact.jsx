@@ -1,15 +1,40 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import "./contact.css";
-import { FaFacebookF, FaLinkedinIn, FaWhatsapp, FaInstagram } from "react-icons/fa";
+import {
+  FaFacebookF,
+  FaLinkedinIn,
+  FaWhatsapp,
+  FaInstagram,
+} from "react-icons/fa";
 import { MdLocationOn, MdEmail, MdCall } from "react-icons/md";
 
 function Contact() {
+  const glowRef = useRef(null);
+
+  useEffect(() => {
+    const glow = glowRef.current;
+
+    const moveGlow = (e) => {
+      glow.style.background = `radial-gradient(
+        200px at ${e.clientX}px ${e.clientY}px,
+        rgba(56,189,248,0.22),
+        transparent 90%
+      )`;
+    };
+
+    window.addEventListener("mousemove", moveGlow);
+    return () => window.removeEventListener("mousemove", moveGlow);
+  }, []);
+
   return (
     <section className="contact-section" id="contact">
-      <h2 className="contact-title">📬 Get In Touch</h2>
+      {/* cursor glow */}
+      <div className="cursor-glow" ref={glowRef}></div>
+
+      <h2 className="contact-title">Get In Touch</h2>
 
       <div className="contact-container">
-        {/* Left Side */}
+        {/* LEFT */}
         <div className="contact-info">
           <div className="info-item">
             <MdLocationOn className="icon" />
@@ -38,15 +63,15 @@ function Contact() {
           <div className="socials">
             <h4>Follow Me</h4>
             <div className="social-icons">
-              <a href="#"><FaLinkedinIn /></a>
-              <a href="#"><FaWhatsapp /></a>
-              <a href="#"><FaInstagram /></a>
-              <a href="#"><FaFacebookF /></a>
+              <a><FaLinkedinIn /></a>
+              <a><FaWhatsapp /></a>
+              <a><FaInstagram /></a>
+              <a><FaFacebookF /></a>
             </div>
           </div>
         </div>
 
-        {/* Right Side */}
+        {/* RIGHT */}
         <div className="contact-form">
           <form>
             <div className="input-group">
@@ -59,7 +84,7 @@ function Contact() {
               <input type="text" placeholder="Subject" required />
             </div>
             <div className="input-group">
-              <textarea placeholder="Your Message" rows="5" required></textarea>
+              <textarea placeholder="Your Message" rows="5" required />
             </div>
             <button type="submit" className="send-btn">
               Send Message 🚀

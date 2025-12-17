@@ -4,125 +4,124 @@
   box-sizing: border-box;
 }
 
-.cont-3 {
+/* ===== SECTION ===== */
+.skills-section {
+  position: relative;
   min-height: 100vh;
-  background-color: rgb(212, 239, 231);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  padding: 4rem 2rem;
+  padding: 6rem 2rem;
+  background: var(--bg-gradient);
+  overflow: hidden;
+  color: var(--text-main);
 }
 
-.skill {
-  color: black;
-  margin-bottom: 2rem;
+/* ===== CURSOR GLOW (SAME AS HOME & ABOUT) ===== */
+.cursor-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  transition: background 0.1s;
+  z-index: 0;
+}
+
+/* ===== TITLE ===== */
+.skills-title {
+  position: relative;
+  z-index: 2;
   text-align: center;
-  font-size: 2.5rem;
+  font-size: 3rem;
+  margin-bottom: 4rem;
+  letter-spacing: 3px;
+  color: var(--accent);
 }
 
-/* ---------- Grid Layout ---------- */
-.skill-grid {
-  background-color: rgb(191, 220, 212);
-  border-radius: 10px;
-  padding: 2rem;
-  display: flex;
-  flex-wrap: wrap;
-  /* grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    grid-template-columns: repeat( 3,1fr); */
-  gap: 2rem;
-  width: 100%;
-  max-width: 1100px;
-  justify-items: center;
-}
-
-/* ---------- Skill Cards ---------- */
-.skill-card {
-  height: 200px;
-  width: 300px;
-  border-radius: 10px;
-  transition: transform 0.3s ease;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+/* ===== GRID ===== */
+.skills-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 3rem;
+  max-width: 1200px;
   margin: auto;
 }
 
-.skill-card:hover {
-  transform: scale(1.05);
+/* ===== CARD ===== */
+.skill-badge {
+  text-align: center;
+  transition: transform 0.4s ease;
 }
 
-/* ---------- Icon ---------- */
-.skill-icon {
-  font-size: 60px;
-  color: #fff;
-  margin-bottom: 15px;
+.skill-badge:hover {
+  transform: translateY(-14px) scale(1.06);
 }
 
-/* ---------- Text ---------- */
-.skill-name {
-  font-size: 22px;
-  font-weight: 500;
-  color: #000;
-  transition: color 0.3s ease;
+/* ===== CIRCLE ===== */
+.badge-circle {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  margin: auto;
+  border-radius: 50%;
+  background: var(--glass);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  box-shadow:
+    0 18px 40px rgba(0,0,0,0.4),
+    0 0 30px rgba(56,189,248,0.3);
 }
 
-.skill-name:hover {
-  color: aqua;
+/* ===== PROGRESS ===== */
+.progress-ring {
+  position: absolute;
+  inset: 10px;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--accent) calc(var(--percent) * 1%),
+    rgba(255,255,255,0.1) 0%
+  );
+  animation: rotate 1.4s ease;
 }
 
-/* ---------- Adjust colors for light backgrounds ---------- */
-.skill-card:nth-child(3) .skill-icon {
-  color: #b7c28c;
-}
-.skill-card:nth-child(4) .skill-icon {
-  color: #5d6d1c;
-}
-.skill-card:nth-child(6) .skill-icon {
-  color: #60625a;
+@keyframes rotate {
+  from { transform: rotate(-90deg); }
+  to { transform: rotate(0); }
 }
 
-/* ---------- Responsive ---------- */
-@media (max-width: 768px) {
-  .skill {
-    font-size: 2rem;
+/* ===== ICON ===== */
+.badge-icon {
+  position: relative;
+  font-size: 3.5rem;
+  color: var(--accent-2);
+  z-index: 2;
+  filter: drop-shadow(0 0 10px var(--accent));
+}
+
+/* ===== TEXT ===== */
+.skill-badge h3 {
+  margin-top: 1rem;
+  font-size: 1.4rem;
+  color: var(--text-main);
+}
+
+.skill-badge p {
+  font-size: 1rem;
+  color: var(--text-soft);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .skills-title {
+    font-size: 2.3rem;
   }
 
-  /* .skill-grid {
-    padding: 1.5rem;
-    gap: 1.5rem;
+  .badge-circle {
+    width: 140px;
+    height: 140px;
   }
 
-  .skill-card {
-    width: 180px;
-    height: 180px;
-  } */
-
-  .skill-icon {
-    font-size: 50px;
-  }
-
-  .skill-name {
-    font-size: 18px;
-  }
-}
-
-@media (max-width: 480px) {
-  .skill {
-    font-size: 1.8rem;
-  }
-
-  .skill-card {
-    width: 160px;
-    height: 160px;
-  }
-
-  .skill-icon {
-    font-size: 45px;
-  }
-
-  .skill-name {
-    font-size: 16px;
+  .badge-icon {
+    font-size: 3rem;
   }
 }

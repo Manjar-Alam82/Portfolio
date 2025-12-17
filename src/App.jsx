@@ -7,6 +7,7 @@ import SkillPage from "./Pages/SkillPage/SkillPage"
 import ContactPage from "./Pages/ContactPage/ContactPage"
 import EducationPage from "./Pages/EducationPage/EducationPage"
 import ProjectPage from "./Pages/ProjectPage/ProjectPage"
+import Footer from "./components/Footer/Footer"
 
 
 
@@ -24,7 +25,7 @@ function App() {
    <Route path ='/education' element ={ <EducationPage/>}/>
    <Route path ='/project' element ={ <ProjectPage/>}/>
    <Route path ='/contact' element ={ <ContactPage/>}/>
-   
+   <Route path ='/footer' element ={ <Footer/>}/>
 </Routes>
 </BrowserRouter>
     </>
@@ -32,3 +33,4 @@ function App() {
 }
 
 export default App
+
