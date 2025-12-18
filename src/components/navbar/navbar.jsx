@@ -19,7 +19,7 @@ function Navbar() {
       <nav className="navbar">
         {/* Logo */}
         <h2 className="logo">
-          Manjar<span>Alam</span>
+          Manjar<span> Alam</span>
         </h2>
 
         {/* Hamburger */}
@@ -43,10 +43,16 @@ function Navbar() {
           )}
         </ul>
 
-        {/* Github */}
-        <a className="github-btn" href="#">
-          <FaGithub /> GitHub
-        </a>
+       {/* Github */}
+<a
+  className="github-btn"
+  href="https://github.com/Manjar-Alam82"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <FaGithub /> GitHub
+</a>
+
       </nav>
     </header>
   );

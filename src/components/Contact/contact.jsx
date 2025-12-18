@@ -60,15 +60,62 @@ function Contact() {
             </div>
           </div>
 
-          <div className="socials">
+          {/* <div className="socials">
             <h4>Follow Me</h4>
             <div className="social-icons">
               <a><FaLinkedinIn /></a>
               <a><FaWhatsapp /></a>
               <a><FaInstagram /></a>
               <a><FaFacebookF /></a>
+             
             </div>
-          </div>
+          </div> */}
+          <div className="socials">
+  <h4>Follow Me</h4>
+
+  <div className="social-icons">
+    {/* LinkedIn */}
+    <a
+      href="https://www.linkedin.com/in/manjar-alam-a78001301?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="social-icon"
+    >
+      <FaLinkedinIn />
+    </a>
+
+    {/* WhatsApp */}
+    <a
+      href="https://wa.me/918252486411"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="social-icon"
+    >
+      <FaWhatsapp />
+    </a>
+
+    {/* Instagram */}
+    <a
+      href="https://www.instagram.com/sr.manzaralam?igsh=MWt1bzIyMmFsYWtycw=="
+      target="_blank"
+      rel="noopener noreferrer"
+      className="social-icon"
+    >
+      <FaInstagram />
+    </a>
+
+    {/* Facebook */}
+    <a
+      href="https://www.facebook.com/share/1HLT6FBWiy/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="social-icon"
+    >
+      <FaFacebookF />
+    </a>
+  </div>
+</div>
+
         </div>
 
         {/* RIGHT */}

@@ -5,8 +5,9 @@ import About from '../../components/about/about'
 import Skills from '../../components/Skills/skills'
 import Education from '../../components/Education/education'
 import Contact from '../../components/Contact/contact'
-import Project from '../../components/Project/project'
 import Footer from '../../components/Footer/Footer'
+import Projects from '../../components/Project/project'
+
 
 const HomePage = () => {
   return (
@@ -16,7 +17,7 @@ const HomePage = () => {
     <About/>
     <Skills/>
     <Education/>
-     <Project/>
+     <Projects/>
     <Contact/>
     <Footer/>
     </>

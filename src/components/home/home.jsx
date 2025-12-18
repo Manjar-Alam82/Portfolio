@@ -2,6 +2,8 @@ import React, { useEffect, useRef, useState } from "react";
 import "./home.css";
 import manjar from "../../assets/manjar.jpg";
 import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
+
 import {
   FaFacebookSquare,
   FaLinkedin,
@@ -68,9 +70,16 @@ function Home() {
         <div className="left">
           <p className="tag">WELCOME TO MY WORLD</p>
 
-          <h1>
-            Hi, I'm <span>Manjar Alam</span>
-          </h1>
+          {/* <h1>
+            Hello, I'm <span>Manjar Alam</span>
+          </h1> */}
+          <motion.h1
+            initial={{ opacity: 0, y: 40 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.9, ease: "easeOut" }}
+          >
+            Hello, I'm <span>Manjar Alam</span>
+          </motion.h1>
 
           {/* ✅ Typed text here */}
           <h2 className="typed">
@@ -92,12 +101,55 @@ function Home() {
             </Link>
           </div>
 
-          <div className="icons">
-            <a className="icon"><FaLinkedin /></a>
+          {/* <div className="icons">
+            <a  className="icon"><FaLinkedin /></a>
             <a className="icon"><FaWhatsappSquare /></a>
             <a className="icon"><FaSquareInstagram /></a>
             <a className="icon"><FaFacebookSquare /></a>
+
+          </div> */}
+          <div className="icons">
+            {/* LinkedIn */}
+            <a
+              href="https://www.linkedin.com/in/manjar-alam-a78001301?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="icon"
+            >
+              <FaLinkedin />
+            </a>
+
+            <a
+              href="https://wa.me/918252486411"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="icon"
+            >
+              <FaWhatsappSquare />
+            </a>
+
+
+            {/* Instagram */}
+            <a
+              href="https://www.instagram.com/sr.manzaralam?igsh=MWt1bzIyMmFsYWtycw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              className="icon"
+            >
+              <FaSquareInstagram />
+            </a>
+
+            {/* Facebook */}
+            <a
+              href="https://www.facebook.com/share/1HLT6FBWiy/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="icon"
+            >
+              <FaFacebookSquare />
+            </a>
           </div>
+
         </div>
 
         {/* RIGHT */}

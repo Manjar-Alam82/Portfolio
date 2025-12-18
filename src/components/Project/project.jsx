@@ -6,7 +6,7 @@ import project2 from "../../assets/project1.png";
 import project3 from "../../assets/pro3.png";
 import project4 from "../../assets/pro4.png";
 
-export default function Project() {
+ function Projects() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(null);
 
@@ -40,7 +40,7 @@ export default function Project() {
   return (
     <>
       <section className="project-section">
-        <h2 className="project-title">My Projects</h2>
+        <h2 className="project-title">MY PROJECTS</h2>
 
         <div className="project-grid">
           {projects.map((p, i) => (
@@ -86,3 +86,4 @@ export default function Project() {
     </>
   );
 }
+export default Projects
